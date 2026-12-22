@@ -294,6 +294,12 @@ please raise an issue at https://github.com/OAI/OpenAPI-Specification.
 Shortly after the specification writers update their schema the automation will pick it up
 and include the updated version in this module.
 
+<a name="contributing"></a>
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md)
+
 <a name="license"></a>
 
 # License
