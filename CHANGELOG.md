@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Changed
+
+- chore: updated dependencies
+  - @biomejs/biome ^2.6.7 → ^2.6.11
+  - @types/node ^26.6.6 → ^26.6.12
+  - typescript ^7.0.2 → ^7.1.2
+
 ## [2.12.0] 13-11-2026
 
 ### Changed
